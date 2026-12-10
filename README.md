@@ -4,11 +4,11 @@
 
 | 入口 | 位置 | 说明 |
 |---|---|---|
-| 要直接用 | [Releases](https://github.com/PETERPANccc/otto/releases) | 解压即用，内置运行时与 Codex CLI，不需要装 Node。**当前这个标签下没有桌面包**，原因见下。 |
+| 要直接用 | [Releases](https://github.com/PETERPANccc/otto/releases) | 解压即用，内置运行时与 Codex CLI，不需要装 Node。当前提供的是**候选包**。 |
 | 要看/改/自己编 | 就是这个仓库 | 源码在这里，构建命令见「从源码构建」。 |
 
 > **候选状态（0.1.200-otto.2-rc.1）**
-> 这是候选版本，不是正式版。桌面包暂不提供下载：原包里含三段**明确禁止再分发**的第三方组件（OpenMausBot Enterprise 目录、Cursor SDK、Anthropic Agent SDK），正在按 [COMPLIANCE 说明](docs/COMPLIANCE.md) 重做合规包，重做完再作为本标签的第二个入口补上。旧的 `v0.1.200-otto.1` 附件已撤回，标签保留。
+> 这是候选版本，不是正式版。桌面包已按 [COMPLIANCE 说明](docs/COMPLIANCE.md) 去掉三段禁止再分发的第三方组件（OpenMausBot Enterprise 目录、Cursor SDK、Anthropic Agent SDK），代价是 Cursor 与 Claude Agent 两个 provider 不可用。**干净 Windows 首启与三个真实成员的原消息往返还没验收**，所以本标签保持 Pre-release。旧的 `v0.1.200-otto.1` 附件已撤回，标签保留。
 
 ## 这份源码是什么
 
