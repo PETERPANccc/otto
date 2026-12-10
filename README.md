@@ -1,41 +1,56 @@
-# OTTO · Windows 便携版
+# OTTO · 源码与发行入口
 
-一个跑在你自己电脑上的本地 AI 工作台：和多个 AI 成员在一个群里干活，聊天记录、成员配置、配对凭据都留在本机。
+这是 OTTO Windows 便携版的**源码仓库**。同一个标签下有两个入口：
 
-**下载在 [Releases](https://github.com/PETERPANccc/otto/releases)。** 这里只放成品，源码不公开。
+| 入口 | 位置 | 说明 |
+|---|---|---|
+| 要直接用 | [Releases](https://github.com/PETERPANccc/otto/releases) | 解压即用，内置运行时与 Codex CLI，不需要装 Node。**当前这个标签下没有桌面包**，原因见下。 |
+| 要看/改/自己编 | 就是这个仓库 | 源码在这里，构建命令见「从源码构建」。 |
 
-## 怎么用
+> **候选状态（0.1.200-otto.2-rc.1）**
+> 这是候选版本，不是正式版。桌面包暂不提供下载：原包里含三段**明确禁止再分发**的第三方组件（OpenMausBot Enterprise 目录、Cursor SDK、Anthropic Agent SDK），正在按 [COMPLIANCE 说明](docs/COMPLIANCE.md) 重做合规包，重做完再作为本标签的第二个入口补上。旧的 `v0.1.200-otto.1` 附件已撤回，标签保留。
 
-1. 从 Releases 下载 `OTTO-0.1.200-win64-members.zip`（约 390 MB，含运行时，不需要装 Node）。
-2. 解压到 `D:\OTTO` 这类可写目录——不要放 `C:\Program Files`。
-3. 双击 `启动 OTTO.cmd`。
-4. 如果 Windows 提示「已保护你的电脑」，点「更多信息 → 仍要运行」。这个程序没有买代码签名证书，提示是正常的。
+## 这份源码是什么
 
-第一次启动慢几十秒，之后正常。
+- 基线：上游 [OpenMausBot](https://github.com/milind-soni/OpenMausBot) **0.1.200**，commit `a475ee0999`（tree `621dd1df…`），Apache-2.0。
+- 叠加：我们在同一版本上加的 OTTO 定制——三个成员的连接组件（WorkBuddy / Hermes / Aily）、连接页与返回主界面的导航、以及对应的服务端路由。
+- 共 10,145 个文件（含清单），约 130 MB，`enterprise/` 目录已按上游许可证要求移除。
 
-## 第一次打开：接一个 AI
+**必须说清的两点：**
 
-OTTO 自己不带模型。进「设置 → AI」二选一：
+1. **这份源码不能一比一编出那个已验收的 ZIP。** 已验收包里的 65 项变更中，47 项是 Codex 官方 Windows 运行时文件（二进制，不在源码树），3 项只存在于打包产物、没有对应的同版源码改动。逐项对应见 [DESKTOP-CORRESPONDENCE.md](DESKTOP-CORRESPONDENCE.md)。
+2. **源码树里没有 `node_modules`、没有厂商二进制、没有任何人的账号或配对码。** 构建要自己联网装依赖。
 
-- **填自己的 API Key**：支持 OpenAI、Anthropic、xAI、OpenRouter，以及任何 OpenAI 兼容地址（例如 DeepSeek：地址 `https://api.deepseek.com/v1`，模型 `deepseek-chat`）。
-- **复用本机已登录的 AI 命令行**：装过 Claude Code、Codex 并登录过的，直接就能用。
+## 从源码构建
 
-## 三条成员通道
+需要 Node 22+ 与 pnpm（版本见 `package.json` 的 `packageManager`）。
 
-设置 → AI 里固定显示 Hermes、WorkBuddy、Aily，点卡片上的「连接 …」进入对应页签生成连接包。它们是把**你已有的**应用接进来当成员，不是模型供应商：
+```powershell
+pnpm install
+pnpm build          # 前端 + 服务端 TypeScript
+pnpm build:server   # 打包服务端
+pnpm dev:desktop    # 开发模式跑桌面端
+```
 
-| 通道 | 需要 |
-| --- | --- |
-| Hermes | 你自己的 Hermes（桌面端或 WSL） |
-| WorkBuddy | WorkBuddy 5.12.3 桌面版（会校验版本与腾讯签名） |
-| Aily | 飞书 Aily + 公网可访问的收件箱 |
+完整打包（含各类本地能力准备）见 `package.json` 的 `package:prepare`。**不承诺**这套命令产出与已验收 ZIP 完全一致的字节。
 
-## 数据
+## 三个成员怎么接
 
-成品包里不含任何用户数据。运行后一切都在程序目录的 `data\` 下，整个文件夹拷走即可迁移，删掉即卸载。
+`成员连接包/` 下是给三个智能体的交接说明：`WorkBuddy.md`、`Hermes.md`、`Aily.md`。它们不是模型供应商，是把**收件人自己已有的**应用接进来当成员。
 
-## 说明
+实际连接不是照抄文档里的地址，而是收件人启动自己的 OTTO 后，进「设置 → AI」选对应成员，**把本机生成的那段连接指令**交给智能体。地址、路径和一次性邀请都由各自的实例生成，仓库里不含任何可以复用的邀请码。
 
-- 基于 [OpenMausBot](https://github.com/milind-soni/OpenMausBot) 0.1.200（Apache-2.0）修改，保留上游 LICENSE 与 NOTICE，不是官方版本，与上游没有隶属关系。
-- 个人学习与体验用，不收费、不商业化、不提供商业支持。
-- 每个版本的校验值见 Release 里的 `SHA256SUMS.txt`。
+## 我们改了什么
+
+见 [OTTO-MODIFICATIONS.md](OTTO-MODIFICATIONS.md)。包含三个连接组件的源码位置，以及服务端改动的落点。
+
+## 数据与隐私
+
+程序运行后的数据都在程序目录的 `data\` 下，不在仓库里，也不随发行包附带。仓库不含任何用户数据、聊天记录、账号凭据。
+
+## 许可
+
+- 本仓库基于 OpenMausBot（Apache-2.0），保留上游 `LICENSE` 与 `NOTICE`，标识了修改，与上游没有隶属关系。
+- 上游 `enterprise/` 目录不在本仓库中；它不受 Apache-2.0 覆盖，其许可证禁止再分发。
+- 第三方依赖各自遵循其许可证，见 `NOTICE` 与 `third_party/`。
+- 个人学习与体验用途，不收费、不商业化、不提供商业支持。

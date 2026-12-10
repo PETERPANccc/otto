@@ -1,0 +1,4352 @@
+{
+  "schema": 1,
+  "release": "OTTO 0.1.200 source only",
+  "upstream": "https://github.com/milind-soni/OpenMausBot",
+  "tag": "v0.1.200",
+  "commit": "a475ee09994c98d166cefc519219c7b31f99d975",
+  "tree": "621dd1dfc200335de787ba40cde2ef4365f839cd",
+  "upstream_entries": 11323,
+  "local_staged_modified": 8,
+  "local_staged_added": 3,
+  "local_untracked": 73,
+  "source_candidate_paths": 11399,
+  "source_files_included_before_release_supplement": 10134,
+  "count_scope": "First matching exclusion per candidate path in the pinned tree + 76 new paths. Ignored disk files outside this universe never enumerated/copied; zero is not a disk-wide absence assertion. binary_large overlaps binary_or_media.",
+  "excluded": {
+    "enterprise": {
+      "count": 10,
+      "reason": "Separate license forbids redistribution"
+    },
+    "node_modules": {
+      "count": 0,
+      "reason": "Installed dependencies"
+    },
+    "dist": {
+      "count": 0,
+      "reason": "Compiled or bundled output"
+    },
+    "build": {
+      "count": 27,
+      "reason": "Build products or branding"
+    },
+    "git": {
+      "count": 0,
+      "reason": "Git history, metadata and references"
+    },
+    "data": {
+      "count": 68,
+      "reason": "Data and data directories, even if referenced by source"
+    },
+    "env": {
+      "count": 3,
+      "reason": "Environment files, including examples"
+    },
+    "tmpexp": {
+      "count": 0,
+      "reason": "Personal experiments"
+    },
+    "tools": {
+      "count": 4,
+      "reason": "Local developer utilities"
+    },
+    "private_release": {
+      "count": 0,
+      "reason": "Private packaging recipe"
+    },
+    "logs": {
+      "count": 2,
+      "reason": "Runtime traces, logs and state"
+    },
+    "cache": {
+      "count": 0,
+      "reason": "Cache and temp files"
+    },
+    "ds_store": {
+      "count": 0,
+      "reason": "Host metadata"
+    },
+    "zip": {
+      "count": 0,
+      "reason": "Archives"
+    },
+    "binary_or_media": {
+      "count": 848,
+      "reason": "Binary files and media"
+    },
+    "binary_large": {
+      "count": 5,
+      "reason": "Binary >=1 MiB (subset of binary_or_media)"
+    },
+    "protected": {
+      "count": 0,
+      "reason": "Filter-managed, encrypted or pointer material; never decrypted"
+    },
+    "nonregular": {
+      "count": 0,
+      "reason": "Link, submodule or nonregular entry"
+    },
+    "legacy_notes": {
+      "count": 1,
+      "reason": "Superseded 0.1.197 notes"
+    },
+    "unclear_rights": {
+      "count": 139,
+      "reason": "Uncleared integration, vendor or visual assets"
+    },
+    "private_tools": {
+      "count": 155,
+      "reason": "Developer, diagnostic, evaluation and automatic publication material"
+    },
+    "not_text": {
+      "count": 1,
+      "reason": "Not UTF-8 text"
+    },
+    "encoded_payload": {
+      "count": 6,
+      "reason": "Embedded media, large opaque payload or non-source data"
+    },
+    "safety_review": {
+      "count": 0,
+      "reason": "Sensitive incident or reproduction fixture"
+    },
+    "upstream_readme_replaced": {
+      "count": 1,
+      "reason": "Replaced by version-specific public release README"
+    }
+  },
+  "rewritten": [
+    {
+      "path": "apps/docs/content/docs/computers/cloud-and-vps.mdx",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "apps/docs/content/docs/computers/local-vm.mdx",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "apps/docs/content/docs/providers/custom-acp.mdx",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "apps/docs/content/docs/self-hosting/deploy-vps.mdx",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "apps/docs/content/docs/self-hosting/redundancy.mdx",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "apps/docs/content/docs/troubleshooting/updates.mdx",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "cloudflare/composio-broker/src/app-events.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "cloudflare/composio-broker/src/files.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/migrations/0003_otp_recipient_rate_limits.sql",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/src/otp-rate-limit.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/src/push-fcm.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/src/push.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/test/control-plane.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/test/push-activity.test.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/test/push-cloud-homes.test.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/test/push-fcm.test.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/test/push.test.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "cloudflare/control-plane/test/setup.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "companion/src/control.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/src/listener.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/test/advertise-watch.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/test/control.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/test/direct-routes.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/test/endpoints.test.ts",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "companion/test/host-firewall.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/test/large-json.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/test/listener.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "companion/test/mdns.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/test/proxy.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/test/tunnel-gzip.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "companion/test/windows-network.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "connector/rust/README.md",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "connector/rust/src/main.rs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "connector/rust/src/sites.rs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "connector/rust/tests/review_allow_list.rs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "connector/test/protocol.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "deploy/e2e/run.sh",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "deploy/e2e/ssh-box.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "deploy/e2e/ssh-install.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "deploy/local/README.md",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "docs/browser-packaging.md",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "docs/cloud-pro.md",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "docs/custom-engines.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/custom-mcp-servers.md",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "docs/deploy-vps.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/self-hosting.md",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-31-04-mascot-shape-catalog.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-31-06-memory-surface.md",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-08-x-research-tools.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-09-x-research-pro-relay.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-27-saved-steps.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-27-talk-shortcut.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-27-waits.md",
+      "categories": [
+        "personal_path",
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-01-mcp-in-chat.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/superpowers/specs/2026-10-07-local-environments-design.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/team-cloud.md",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "docs/verification/evidence/bot-attach-file/README.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/verification/local-vm-resume.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/verification/podman-firefox.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "docs/verification/podman-self-hosting.md",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/android-device.test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/app-install-desktop.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/app-install-test-fixture.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/app-install.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/app-permissions.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/capabilities.test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/clean-workspace.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/cloud-account.node-test.mjs",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/cloud-home.node-test.mjs",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/cloud-rail.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/cloud-send.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/cloud-sync-scan.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/cloud-sync-state.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/companion-settings.node-test.mjs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/company-backups.node-test.mjs",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/control-plane-client.test.mjs",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/cua-linux.test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/data-dir-lease.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/desktop-prefs.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/desktop-viewer.node-test.mjs",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/device-link.node-test.mjs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/diagnostics.test.mjs",
+      "categories": [
+        "personal_path",
+        "private_key",
+        "credential",
+        "literal_secret",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/egress-addresses.mjs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/environments.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/launch-analytics.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/launch-probes.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/lend-automatically.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/lend-own-server.node-test.mjs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/lending-dialogs.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/lending-guards.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/lent-folders.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/lent-folders.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/lent-git.node-test.mjs",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/lent-mcp.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/main-compile-cache.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/managed-companion-tunnel.test.mjs",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/managed-composio.test.mjs",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/menu.test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/move-lending.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/move-status.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/one-home.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/open-at-login.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/org-library.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/package-install-command.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/phone-link-routes.node-test.mjs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/save-file.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/server-address.node-test.mjs",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "electron/server-child-launch.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/server-install-plan.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/server-install.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/server-probe.node-test.mjs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/server-supervisor.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/shared-computer-access.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "electron/shared-drives.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/system-name.test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/system-proxy.test.mjs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/tailnet.mjs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/tailnet.test.mjs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "electron/talk-main.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/update-errors.node-test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/updater.test.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "electron/use-my-mac.node-test.mjs",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "relay/rust/src/limits.rs",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "relay/test/limits.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "scripts/network-connector.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "scripts/server-installer.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "scripts/smoke-cua-container.mjs",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "scripts/smoke-packaged-server.mjs",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "scripts/testing/browser-evidence.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "scripts/testing/cloud-preview.tsx",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "scripts/testing/team-computers-fixture.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "scripts/testing/team-share-ui.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "scripts/testing/update-runner.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "scripts/testing/voice-latency-stub.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "scripts/verify-chat-polish.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "scripts/verify-company-backups.mjs",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "scripts/verify-desktop-viewer.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "scripts/verify-ios-local-vm.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "scripts/verify-japanese-desktop.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "scripts/verify-pi-shell-timeouts.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "scripts/verify-pi-tool-scope.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "scripts/verify-workspace-backup.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/active-routines-context.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/admin-activity.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/admin-activity.test.ts",
+      "categories": [
+        "private_host",
+        "credential",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/agents-bridge-switch.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/app-settings.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/app-settings/host.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/attach-file-hint.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/attachments.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/automation-instructions.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/boat-included.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/bot-api-host.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/bot-attachment.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/bot-box/box-probe.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/bot-box/broker-github.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/bot-box/broker-github.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/bot-box/broker-headers.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/bot-box/broker-probe.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/bot-box/broker.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/bot-box/detect.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/bot-box/egress-gate.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/bot-box/egress-gate.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/bot-box/env.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/bot-box/plan.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/bot-cwd.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/bot-file-save.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/bot-library.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/bot-link-mesh.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/bot-link/link-crossing.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/browser-live.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/browser-page-health.test.ts",
+      "categories": [
+        "personal_path",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/browser-processes.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/browser-remote.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/browser-runtime.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/browser-tool-shape.test.ts",
+      "categories": [
+        "personal_path",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/browser/cdp/s4-actions.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/browser/chrome/host-setup.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/browser/chrome/processes.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/browser/chrome/resolve.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/browser/chrome/wrapper.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/browser/egress/gate.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/browser/egress/hostile-pages.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/browser/egress/names.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/browser/egress/names.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/browser/egress/policy.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/browser/egress/policy.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/browser/egress/registry.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/caddy.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/chat-apps-mcp.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/chat-apps.test.ts",
+      "categories": [
+        "credential",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/chat-widgets.test.ts",
+      "categories": [
+        "credential",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/claude-account-api.test.ts",
+      "categories": [
+        "literal_secret",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/claude-accounts.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/claude-endpoints.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/claude-sign-in-viewer.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/cli-api-setup.test.ts",
+      "categories": [
+        "credential",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/cli-invocation.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cli-phone-setup.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/cli-prompts.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/cli-reach.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/cli-reach.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/cli-updates.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cli.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/cli.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/cloud-browser/cloud-browser.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-browser/download-disk-failure.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-browser/hardening.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/cloud-browser/testing/fake-computer.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-chat-merge.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-computer-disk.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-computer-files.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-computer-lazy.e2e.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-computer-tools.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-connected-apps.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/cloud-connections-stayed.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-diagnose.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/cloud-health.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-home-address.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/cloud-home-server.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-home-start.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/cloud-home.test.ts",
+      "categories": [
+        "credential",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/cloud-send-kinds.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-send-verify.test.ts",
+      "categories": [
+        "credential",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/cloud-send.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-sync-store.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-sync.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/cloud-team-admin.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/cloud-team-bitwarden.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/cloud-team-network-connector.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/codex-endpoints.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/command-allowlist.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/composio-files.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/composio.test.ts",
+      "categories": [
+        "literal_secret",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/computer-engine-removal.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/config-backup-clock.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/config-reload.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/config-reload.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/config.test.ts",
+      "categories": [
+        "private_host",
+        "credential",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/connector-files.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/connector-files.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/container-computer.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/container-computer.ts",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/container-exec.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/container-isolation.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/container-mcp.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/context-rebuild.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/control-omb.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/custom-domain.test.ts",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/custom-domain.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/decider-rooms.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/decider/decider-config.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/decider/decider.test.ts",
+      "categories": [
+        "credential",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/decider/helper-backends.test.ts",
+      "categories": [
+        "credential",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/decider/openrouter.test.ts",
+      "categories": [
+        "credential",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/decider/turn-effort.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/decision-log.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/default-bot.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/desktop-updates.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/device-links.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/devs-report-send.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/devs-report.test.ts",
+      "categories": [
+        "personal_path",
+        "private_key",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/digest.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/draft-block.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/drivers/acp/cline.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/drivers/acp/devin.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/drivers/acp/exit-report.test.ts",
+      "categories": [
+        "private_key",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/drivers/acp/kimi-device-auth.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/drivers/acp/media-links.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/acp/quiet-status.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/drivers/acp/qwen-catalog.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/drivers/acp/qwen.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/acp/version-probe.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/agents-call.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/agents-catalog-goldens/bridged.tools-list.json",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/agents-catalog-goldens/full.tools-list.json",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/agents-catalog.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/agents-proxy.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/antigravity-cli-login.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/drivers/antigravity-native-login.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/drivers/antigravity-opt-in.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/drivers/antigravity-processes.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/antigravity-skills.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/antigravity-temp.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/antigravity.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/chat-mcp-tools.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/drivers/chatgpt-plan-auth.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/drivers/claude-bot-settings.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/claude-login-auth.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/drivers/claude-model-access.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/claude-sign-in.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/claude-transcript-images.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/claude.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/drivers/codex-identity.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/drivers/codex-update.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/codex.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/drivers/engine-errors.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/drivers/local-inject-matrix.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/drivers/minimax.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/drivers/openai-compat.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/drivers/own-mcp-http.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/drivers/permission-command.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/drivers/phone-proxy.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/drivers/tool-progress.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/email-draft-card.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/email-draft-card.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/email/client.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/email/drafts-attachments.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/email/host.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/email/send-turn-lifetime.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/email/sending.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/email/service.test.ts",
+      "categories": [
+        "private_host",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/engine-check.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/engine-homes/box.linux.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/engine-install.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/engine-limits.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/engine-prestart.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/engine-status-reads.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/env-path.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/environment.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/extractor/extractor.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/fleet-cli-filesystem.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/fleet.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/git/working-copy-state.test.ts",
+      "categories": [
+        "personal_path",
+        "machine_workspace"
+      ]
+    },
+    {
+      "path": "server/github/gh-cli.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/github/git-access.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/github/git-credential.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/github/personal-hosts.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/grok-history.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/grok-move-mcp.test.ts",
+      "categories": [
+        "credential",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/group-local-vm.e2e.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/harness-mcp-proxy.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/harness/bus.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/harness/live-steps.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/harness/public-reply.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/harness/registry.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/harness/wsl-launch.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/headless/engine.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/headless/export.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/headless/main.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/headless/team-apply.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/headless/team-file.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/host/ask-cards.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/host/bitwarden-secrets.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/host/bitwarden-uri-match.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/host/bitwarden-vault.test.ts",
+      "categories": [
+        "private_host",
+        "literal_secret",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/host/browser-cloud-sandbox.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/host/browser.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/host/check-work.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/host/chief-incident-spend.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/host/cloud-computer-reset-asks.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/host/devs-reports.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/host/engine-session-sweep.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/host/handoff-files.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/host/handoff-files.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/host/handoff-inbox.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/host/included-hosting.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/host/limit-takeover.test.ts",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/host/loop-guard.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/host/media-cards.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/host/meetings-host.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/host/netlify-sites.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/host/proactive-mausbot.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/host/remote-teammate-handoff.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/host/reply-voice-notes.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/host/secret-cards.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/host/self-help-host.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/host/team-messages.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/host/team-own-key-person-apps.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/hosted-models-api.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/hosted-slack.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/image-generation.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/included-services.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/index.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host",
+        "credential",
+        "literal_secret",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/index.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/lan-address.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/lan-address.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/lent-copies.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/lent-mcp.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/lent-screen-guidance.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/limit-reset.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/live-call-controller.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/live-call.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/live-call.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/live-custom.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/local-vm-browser-profiles.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/local-vm-inventory.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/local-vm-profiles.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/login-handoff.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/managed-desktop.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/managed-policy.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/mcp-bot-rules.test.ts",
+      "categories": [
+        "literal_secret",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/mcp-environment.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/mcp-gate-config.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/mcp-http.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/mcp-oauth-discovery.test.ts",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/mcp-oauth-refresh-races.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/mcp-oauth.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/mcp-proxy-cidr.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/mcp-public-url.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/mcp-registry.test.ts",
+      "categories": [
+        "literal_secret",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/mcp-remote-proxy.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/mcp-restart.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/mcp-schema-validator.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/mcp-server.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/mcp-strict-handshake.test.ts",
+      "categories": [
+        "private_host",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/media-router.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/media-router.test.ts",
+      "categories": [
+        "private_host",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/meetings/routes.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/meetings/startup-cancellation.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/memory-journal.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/memory-upkeep.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/message-file.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/model-catalog/trim.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/move-back.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/move-changes.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/move-changes.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/moved-paths-repair.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/network-connectors.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/network-connectors.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/onepassword.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/openai-compat-vm.e2e.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/opencode-variants.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/outbound-requests.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/outside-file-guard.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/package-export.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/pairing-base.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/parallel-threads.e2e.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/perf/disk-usage.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/perf/launch-timings.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/perf/perf-privacy.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/perf/process-health.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/perf/setup-steps.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/perf/stall-sample.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/perf/turn-starts.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/phone-push.e2e.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/place-move.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/places/place-proxy.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/plan-usage.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/postiz.e2e.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/postiz/connection.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/presets.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/procs.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/profile-requests.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/profile-versions.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/redact.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host",
+        "private_key",
+        "credential",
+        "literal_secret",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/registry-c2-recovery.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/remote-sessions.test.ts",
+      "categories": [
+        "private_host",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/remote-teammates.test.ts",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/request-auth.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/request-auth.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/routes/antigravity-leftovers.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/routes/app-hosting.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/routes/bot-skills.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/routes/cloud-send.test.ts",
+      "categories": [
+        "personal_path",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/routes/cloud-sync.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/routes/computer-browsing.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/routes/config-reload.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/routes/image-tools.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/routes/instances.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/routes/internal-mcp.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host",
+        "credential",
+        "literal_secret",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/routes/logins.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/routes/mcp-servers.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/routes/network-connectors.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/routes/openai-compat-endpoints.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/routes/phone-gate.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/routes/phone-screen.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/routes/published-pages.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/routes/share-computer.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/routes/speech-tools.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/routes/vault.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/routes/video-tools.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/routes/waits.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/routine-execution.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/routine-list.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/routine-requests.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/routines.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/runtime-roots.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/safety-floor-gate.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/safety-floor.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/safety-floor.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/secret-vault.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/self-doctor.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/sentinel/cli.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/sentinel/paths.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/service-cli.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/service-cli.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/service-unit.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/sessions.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/setup-import.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/setup-mode.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/share-computer.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/share-github.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/share.e2e.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/share.test.ts",
+      "categories": [
+        "personal_path",
+        "credential"
+      ]
+    },
+    {
+      "path": "server/sign-in-resume.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/skill-burger/desk-record.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/skill-burger/executors.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/skill-burger/runs.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/skill-burger/working-directory.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/skill-fetch.test.ts",
+      "categories": [
+        "credential",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/skill-library.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/skill-publish-to-netlify.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/skill-request-card.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/skill-usage.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/starter-bots.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/step-summary.test.ts",
+      "categories": [
+        "credential",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/surface.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/system-prompt.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/system-prompt.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/tailnet-listener.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/tailnet-listener.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/tailscale.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/team-personal-mcp-broker.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/team-setup-requests.test.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "server/testing/fake-acp-cli.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/testing/fake-bws.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/testing/fake-codex-app-server.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/testing/fake-cursor-sdk.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/testing/fake-pi-cli.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/thread-notes.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/thread-title.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/toml-lite.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/trigger-instructions.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/trigger-tools.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/trust-controls.e2e.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/tts/gemini.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/use-my-mac.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/vault-store.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/video-generation.e2e.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "server/video-generation.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/vps-computer.test.ts",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/vps-computer.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/vps-container-mcp.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/vps-exec.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/vps-inventory.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/vps-routing.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/wait-follow-up-lineage.e2e.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "server/wait-probes.test.ts",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "server/workspace-backup-paths.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/workspace-backup-policy.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "server/workspace-backup-worker.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/workspace-backup-workflow.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "server/workspace-backup.test.ts",
+      "categories": [
+        "personal_path",
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "shared/announcements.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "shared/app-frame/bridge.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "shared/app-frame/csp.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "shared/composio-storage.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "shared/grok-import.test.ts",
+      "categories": [
+        "credential",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "shared/image-generation.test.ts",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "shared/image-generation.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "shared/logins.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "shared/markdown-plain-paths.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "shared/markdown-windows-paths.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "shared/markdown-windows-paths.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "shared/meetings.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "shared/network-sites.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "shared/network-sites.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "shared/pairing-code.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "shared/pairing-link.test.ts",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "shared/place-ids.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "shared/private-host.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "shared/publish-scrub.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "shared/publish-scrub.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "shared/publish-scrub.vectors.json",
+      "categories": [
+        "personal_path",
+        "private_host",
+        "private_key",
+        "credential"
+      ]
+    },
+    {
+      "path": "shared/redact-linear.test.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "shared/skill-burger/delegation.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "shared/skill-burger/draft.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "shared/skill-files.test.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "shared/system-message-guard.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "shared/thread-folder.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/AttachmentGallery.reply-group.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/AttachmentGallery.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/AttachmentPreview.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/BotSettingsDialog.simple.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/CallView.journeys.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ChatMarkdown.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ComputerFilesPane.test.ts",
+      "categories": [
+        "machine_workspace"
+      ]
+    },
+    {
+      "path": "src/components/ComputerPanel.android.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ComputerPanel.focus.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ComputerPanel.lazy.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ComputerPanel.live.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ComputerPanel.simple.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ComputerPanel.tabs.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ComputerPanel.takeover.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ConnectedWorkspacesSettings.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/CustomDomainSettings.test.ts",
+      "categories": [
+        "private_host",
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "src/components/DiagnosticsRow.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/FilePreviewContent.outside.dom.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/FilesView.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/HostFirewallNote.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/HtmlFilePreview.dom.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/ImportDialog.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/LocalComputerSection.tsx",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/OpenAiCompatServers.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/components/PhonePairingQr.tsx",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/PhoneSetupFlow.ime.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/PhoneSetupFlow.onDemand.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/PhoneSetupFlow.publicNetwork.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/PlacesRail.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/RemoteAccessCheck.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/RemoteComputerSection.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "src/components/RevealOriginalMenu.dom.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/RevealOriginalMenu.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/SecretRequestCard.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/components/ServerList.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/TemplateCard.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/VaultSettings.test.ts",
+      "categories": [
+        "literal_secret"
+      ]
+    },
+    {
+      "path": "src/components/WindowFrameBar.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/bot-settings/AccessSection.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/devices/AccessList.tsx",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/devices/OfficeNetworkSection.dom.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/devices/OfficeNetworkSection.tsx",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/devices/ShareComputer.tsx",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/github/GithubAppCard.dom.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/components/keys/BoatSignIn.dom.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/components/keys/KeyRow.analytics.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/components/keys/KeysPage.dom.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/components/keys/key-catalog.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/components/published-apps/PublishedSiteCards.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "src/components/published-apps/preview.security.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "src/components/room-panel/RoomPanel.dom.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/components/settings/pages/DevicesPage.dom.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/computer-ask-preview.tsx",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/devices-preview.tsx",
+      "categories": [
+        "personal_path",
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/github-sign-in-preview.tsx",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/lib/analytics-allowlist.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/lib/bot-overview-text.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/lib/browser-address.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/lib/companion-pairing.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/lib/companion-pairing.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/lib/composer-attachments.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/lib/connect-ai-events.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/lib/devices.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/lib/edit-source.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/lib/friendly-activity.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/lib/github-sign-in.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/lib/intake-files.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/lib/mcp-sign-in.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "src/lib/page-open.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "src/lib/phone-setup.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/lib/plain-error.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/lib/product-events.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/lib/published-links.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "src/lib/remote-access-diagnosis.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/lib/share-access.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/lib/short-path.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/lib/spoken-reply-stream.test.ts",
+      "categories": [
+        "private_key"
+      ]
+    },
+    {
+      "path": "src/lib/thread-refs.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "src/lib/tool-step-label.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    },
+    {
+      "path": "src/lib/usage-snapshot.test.ts",
+      "categories": [
+        "credential"
+      ]
+    },
+    {
+      "path": "src/lib/web-panels.test.ts",
+      "categories": [
+        "url_userinfo"
+      ]
+    },
+    {
+      "path": "src/locales/de.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/en.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/es.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/fa.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/fr.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/hi.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/id.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/it.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/ja.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/ko.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/pl.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/pt-br.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/ru.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/th.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/tr.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/uk.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/vi.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/zh-tw.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/locales/zh.json",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/pair/PairPage.test.ts",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/phone-relay-preview.tsx",
+      "categories": [
+        "private_host"
+      ]
+    },
+    {
+      "path": "src/state/store.test.ts",
+      "categories": [
+        "personal_path"
+      ]
+    }
+  ],
+  "excluded_overlay_paths": [
+    {
+      "path": "MODIFICATIONS.md",
+      "reason": "legacy_notes"
+    },
+    {
+      "path": "build/icon.png",
+      "reason": "build"
+    },
+    {
+      "path": "scripts/testing/otto-aily-room-smoke.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/otto-cold-recovery.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/otto-hermes-multi.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/otto-hermes-unified-smoke.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/otto-migration-smoke.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/otto-one.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/otto-packaged-client.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/otto-pull-smoke.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/workbench-binding-smoke.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/workbench-deferred-smoke.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/workbench-direct-smoke.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/workbench-retry-observe.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "scripts/testing/workbench-wait-boundaries.node-test.mjs",
+      "reason": "private_tools"
+    },
+    {
+      "path": "server/pachat-reader-launch.ts",
+      "reason": "unclear_rights"
+    },
+    {
+      "path": "tools/aily-direct-pilot/desktop.py",
+      "reason": "tools"
+    },
+    {
+      "path": "tools/aily-direct-pilot/receiver.mjs",
+      "reason": "tools"
+    },
+    {
+      "path": "tools/aily-direct-pilot/transport.mjs",
+      "reason": "tools"
+    },
+    {
+      "path": "tools/aily-direct-pilot/transport.test.mjs",
+      "reason": "tools"
+    }
+  ],
+  "reference_package_sha256": "b606c2133f41f38f78003daf7737c083f862df228aecdb04711528cc140d315a",
+  "same_version_source_build_proven": false,
+  "source_build_runtime_tests": "NOT RUN; source-only review",
+  "remote_verified": "UNKNOWN; offline",
+  "security_scope": "UTf-8 and finite indicator/credential/file-type scan, not a proof of absence; public attributions, generic paths, protocol examples and public provider identifiers are not private sender accounts.",
+  "prepared_migration_list_entries": 73
+}

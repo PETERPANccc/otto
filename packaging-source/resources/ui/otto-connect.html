@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OTTO · 连接成员</title>
+<style>
+  :root{--bg:#121212;--panel:#1b1b1d;--line:#2c2c30;--text:#e9e9ea;--muted:#9a9aa2;--accent:#4f8cff;--ok:#38b06b;--warn:#d9a23a;--err:#d9534f}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.6 "Microsoft YaHei UI","Segoe UI",system-ui,sans-serif}
+  header{padding:20px 24px 12px;border-bottom:1px solid var(--line)}
+  h1{margin:0 0 4px;font-size:18px;font-weight:600}
+  header p{margin:0;color:var(--muted);font-size:12.5px}
+  .tabs{display:flex;gap:6px;padding:14px 24px 0}
+  .tab{border:1px solid var(--line);background:transparent;color:var(--muted);padding:7px 16px;border-radius:8px;cursor:pointer;font-size:13.5px}
+  .tab.active{background:var(--panel);color:var(--text);border-color:#3a3a40}
+  main{padding:16px 24px 32px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+  .card h2{margin:0 0 6px;font-size:15px;display:flex;align-items:center;gap:10px}
+  .pill{font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+  .pill.ok{color:#bfe9cf;border-color:#2c6b45;background:#163d27}
+  .pill.warn{color:#f2d9a8;border-color:#6b5326;background:#3a2f16}
+  .pill.err{color:#f3c1bf;border-color:#6b2f2d;background:#3a1c1b}
+  .muted{color:var(--muted);font-size:12.5px}
+  ul.req{margin:8px 0 0 18px;padding:0;color:var(--muted);font-size:12.5px}
+  ul.req li{margin:3px 0}
+  .row{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap}
+  button.act{background:var(--accent);border:0;color:#fff;padding:9px 16px;border-radius:8px;cursor:pointer;font-size:13.5px}
+  button.act[disabled]{opacity:.45;cursor:not-allowed}
+  button.ghost{background:transparent;border:1px solid var(--line);color:var(--text);padding:9px 14px;border-radius:8px;cursor:pointer;font-size:13px}
+  pre.out{margin:14px 0 0;background:#0e0e10;border:1px solid var(--line);border-radius:10px;padding:14px;white-space:pre-wrap;word-break:break-word;max-height:340px;overflow:auto;font:12.5px/1.55 Consolas,"Cascadia Mono",monospace;color:#d7d7dc;display:none}
+  .note{margin-top:12px;padding:10px 12px;border-radius:8px;background:#191d24;border:1px solid #253142;color:#b9c6d8;font-size:12.5px;display:none}
+  div.err{margin-top:12px;color:#f3c1bf;font-size:12.5px;display:none}
+  #return-otto{display:inline-block;margin-bottom:10px;padding:7px 14px;border:1px solid var(--line);border-radius:8px;color:var(--text);text-decoration:none}
+  #return-otto:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  footer{padding:0 24px 24px;color:#6f6f78;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <a id="return-otto" href="/">← 返回 OTTO 主界面</a>
+  <h1>连接成员</h1>
+  <p>这三条是成员通道，不是模型供应商。「设置 → AI」中能看到通道，不代表已经配对。选择通道查看连接条件，再将连接包交给对应的应用。</p>
+</header>
+
+<div class="tabs">
+  <button class="tab active" data-tab="hermes">Hermes</button>
+  <button class="tab" data-tab="workbuddy">WorkBuddy</button>
+  <button class="tab" data-tab="aily">Aily</button>
+</div>
+
+<main>
+  <section id="panel-hermes" class="panel">
+    <div class="card">
+      <h2>Hermes <span id="status-hermes" class="pill">读取中…</span></h2>
+      <div class="muted">把你自己的 Hermes（桌面端或 WSL）接到 OTTO，用它现有的档案、记忆、工具和模型额度。</div>
+      <ul class="req">
+        <li>需要：这台电脑上已经有你的 Hermes，并且能在它里面执行 PowerShell / bash。</li>
+        <li>默认用当前档案主动查收，只需档案实际显示名。仅在选择同机 WSL 推送时才需要确认档案、源码、Python 与发行版。</li>
+        <li>配对码 15 分钟内有效，只在本机和 OTTO 通信，不要写进记忆或发给别人。</li>
+      </ul>
+      <div class="row">
+        <button class="act" data-gen="hermes">生成连接包</button>
+        <button class="ghost" data-refresh>刷新状态</button>
+      </div>
+      <div class="err" id="err-hermes"></div>
+      <pre class="out" id="out-hermes"></pre>
+      <div class="row" id="copyrow-hermes" style="display:none">
+        <button class="ghost" data-copy="hermes">复制连接包</button>
+        <span class="muted" id="copied-hermes"></span>
+      </div>
+      <div class="note" id="note-hermes" style="display:block">用法：复制下面的整段内容，作为一条任务发给你自己的 Hermes。选一种接法，仅执行一次 setup；有自动化权限才能建查收计划，否则可以手动查收。不要把配对当作回帖。</div>
+    </div>
+  </section>
+
+  <section id="panel-workbuddy" class="panel" style="display:none">
+    <div class="card">
+      <h2>WorkBuddy <span id="status-workbuddy" class="pill">读取中…</span></h2>
+      <div class="muted">把原版 WorkBuddy 接到 OTTO 本机群聊，不经过远程群、不用 MCP、不另起模型。</div>
+      <ul class="req">
+        <li>打开这台 Windows 电脑上你自己的 WorkBuddy。它需要能执行本机 PowerShell；要自动查收，还需要它自己的定时任务功能。</li>
+        <li>点击生成，把完整连接包作为一条任务交给 WorkBuddy。地址和邀请只用于这台电脑；不要拿别人生成的包。</li>
+        <li>等它报告配对结果、是否建成计划及下次执行时间。没有计划功能也可以请它立即手动查收。</li>
+      </ul>
+      <div class="row">
+        <button class="act" data-gen="workbuddy">生成 WorkBuddy 连接包</button>
+        <button class="ghost" data-refresh>刷新状态</button>
+      </div>
+      <div class="err" id="err-workbuddy"></div>
+      <pre class="out" id="out-workbuddy"></pre>
+      <div class="row" id="copyrow-workbuddy" style="display:none">
+        <button class="ghost" data-copy="workbuddy">复制连接包</button>
+        <span class="muted" id="copied-workbuddy"></span>
+      </div>
+      <div class="note" id="note-workbuddy" style="display:block">怎么验收：在包含这个成员的 OTTO 群任务中，从成员列表选中它，把唯一的 @提及 放在消息开头，发一次「只回复：收到 W42」。让它按包内步骤立即查收，不用等十分钟。在 OTTO 同一条消息下看到它的答复才算成功。</div>
+    </div>
+  </section>
+
+  <section id="panel-aily" class="panel" style="display:none">
+    <div class="card">
+      <h2>Aily <span id="status-aily" class="pill">读取中…</span></h2>
+      <div class="muted">把飞书 Aily 接到 OTTO：Aily 执行任务，结果回到 OTTO 的原消息。</div>
+      <ul class="req">
+        <li>需要你自己的云端 Aily，能执行 HTTPS 请求并安全保存凭据。无需安装额外软件或提供个人域名。</li>
+        <li>仅在你授权后，OTTO 才通过随包 Cloudflare 临时隧道公开这个成员的独立收件箱，不公开工作台。配对、任务正文和答复会经过第三方 Cloudflare。</li>
+        <li>先启用，再生成连接包，把整段发给你自己的 Aily。关闭 OTTO 或停用后临时地址和授权作废；再次使用要更新 Aily 的 OTTO 计划。不要影响其他计划。</li>
+      </ul>
+      <div class="row">
+        <button class="act" type="button" id="aily-enable">授权并启用临时收件箱</button>
+        <button class="ghost" data-gen="aily">生成连接包</button>
+        <button class="ghost" type="button" id="aily-disable">停用临时收件箱</button>
+        <button class="ghost" data-refresh>刷新状态</button>
+      </div>
+      <div class="err" id="err-aily"></div>
+      <pre class="out" id="out-aily"></pre>
+      <div class="row" id="copyrow-aily" style="display:none">
+        <button class="ghost" data-copy="aily">复制连接包</button>
+        <span class="muted" id="copied-aily"></span>
+      </div>
+      <div class="note" id="note-aily" style="display:block">用法：复制整段内容，发给你的 Aily。它使用本次专用 HTTPS 地址配对，经你同意再建立查收计划；在原消息下看到它的回复才算验收。</div>
+    </div>
+  </section>
+</main>
+<footer>连接包只在本机生成，配对码一次有效；关闭这个窗口不会断开已配对的成员。</footer>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const endpoints = new Map([['hermes', '/api/otto-hermes'], ['workbuddy', '/api/workbench-native'], ['aily', '/api/otto-aily']]);
+const latest = new Map();
+let lastWorkBuddy = null;
+
+function pill(el, text, cls) {
+  el.textContent = text;
+  el.className = "pill" + (cls ? " " + cls : "");
+}
+
+async function getJSON(url, options) {
+  const res = await fetch(url, { ...options, mode: "same-origin", referrerPolicy: "same-origin", credentials: "same-origin", cache: "no-store" });
+  const text = await res.text();
+  let data = null;
+  try { data = text ? JSON.parse(text) : null; } catch { data = { raw: text }; }
+  if (!res.ok) {
+    const message = (data && (data.error || data.message)) || ("HTTP " + res.status);
+    const error = new Error(message);
+    error.status = res.status;
+    throw error;
+  }
+  return data;
+}
+
+function statusOf(channel, s) {
+  const invalid = () => { throw new Error('状态数据不完整'); };
+  const member = m => !!m && typeof m.id === 'string' && m.id.trim() && typeof m.name === 'string' && m.name.trim();
+  if (!s || s.error || s.platform !== channel) return invalid();
+  if (channel === 'hermes') {
+    if (typeof s.configured !== 'boolean' || !Array.isArray(s.members) || !s.members.every(member) || s.configured !== (s.members.length > 0)) return invalid();
+    return s.configured ? ['已配置 · ' + s.members.map(m => m.name).join('、'), 'ok'] : ['未连接', 'warn'];
+  }
+  if (channel === 'workbuddy') {
+    if (typeof s.paired !== 'boolean' || (s.member !== null && !member(s.member)) || (s.paired && !s.member)) return invalid();
+    if (s.pullConfigured === true) return ['已配对 · 主动查收；计划和回帖待原应用确认', 'warn'];
+    if (!s.paired) return ['未配对', 'warn'];
+    if (s.transportActive === true) return ['已配对 · 后台接收组件在线；回帖待验', 'warn'];
+    if (s.transportActive === false) return ['已配对 · 后台接收组件离线', 'warn'];
+    return ['已配对 · 接收状态未知', 'warn'];
+  }
+  if (typeof s.configured !== 'boolean' || typeof s.mailboxReady !== 'boolean' || ('paired' in s && typeof s.paired !== 'boolean')) return invalid();
+  if (s.mailbox?.phase === 'unavailable') return ['收件箱组件不可用', 'err'];
+  if (s.mailbox?.phase === 'starting') return ['正等待临时 HTTPS 地址', 'warn'];
+  if (s.mailbox?.phase === 'off') return ['未启用 · 没有公开收件箱', 'warn'];
+  if (s.mailbox?.lastReplyAt && s.paired) return ['本次收件箱收到回帖 · 请核对原消息', 'ok'];
+  if (s.paired && s.mailbox?.lastInboxAt) return ['Aily 已查收 · 尚无回帖', 'warn'];
+  if (!s.mailboxReady) return ['收件箱未就绪', 'warn'];
+  if (s.paired === true && !s.configured) return invalid();
+  if (s.paired === true) return ['Aily 已配对 · 等待查收', 'warn'];
+  if (s.configured && s.paired === undefined) return ['已配置 · 配对未确认', 'warn'];
+  return ['临时地址已分配 · Aily 尚未配对', 'warn'];
+}
+
+async function refresh(channel) {
+  const token = Symbol();
+  latest.set(channel, token);
+  const el = $('status-' + channel);
+  try {
+    const s = await getJSON(endpoints.get(channel), { signal: AbortSignal.timeout(6500) });
+    if (latest.get(channel) !== token) return;
+    pill(el, ...statusOf(channel, s));
+    if (channel === 'aily' && s.mailbox) {
+      const active = !!s.mailboxReady;
+      $('aily-enable').disabled = active || s.mailbox.phase === 'starting' || s.mailbox.phase === 'unavailable';
+      $('aily-disable').disabled = !active && s.mailbox.phase !== 'starting';
+      document.querySelector('[data-gen="aily"]').disabled = !active || !!s.paired;
+    }
+    if (channel === "workbuddy") { lastWorkBuddy = s; const b=document.querySelector(`[data-gen="workbuddy"]`); if (!b.disabled) b.textContent=s.pullConfigured ? "获取现有查收与回帖说明" : "生成 WorkBuddy 连接包"; }
+    el.removeAttribute('title');
+  } catch (error) {
+    if (latest.get(channel) !== token) return;
+    pill(el, error.status === 403 ? '未能验证状态 · 请从 OTTO 打开' : '状态未知 · 读取失败', 'err');
+    el.title = error.message;
+  }
+}
+
+function showError(channel, message) {
+  const el = $("err-" + channel);
+  el.textContent = message;
+  el.style.display = message ? "block" : "none";
+}
+
+async function generate(channel) {
+  showError(channel, "");
+  const out = $("out-" + channel);
+  const button = document.querySelector(`[data-gen="${channel}"]`);
+  if (button.disabled) return;
+  if (channel === 'workbuddy' && (!lastWorkBuddy || (lastWorkBuddy.paired && !lastWorkBuddy.pullConfigured)) && !window.confirm('已有配对或暂不能确认状态。已有查收计划可直接沿用，无需重新生成；新邀请会替换未使用的旧邀请，执行新包会切换或更新接收方式。请在无待办时继续。')) return;
+  const label = button.textContent;
+  out.textContent = ''; out.style.display = 'none';
+  $('copyrow-' + channel).style.display = 'none';
+  button.disabled = true;
+  button.textContent = "生成中…";
+  try {
+    let data;
+    if (channel === "hermes") {
+      data = await getJSON("/api/otto-hermes/handoff", {
+        method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ userAction: true }),
+      });
+    } else if (channel === "workbuddy") {
+      data = await getJSON("/api/workbench-native/polling", {
+        method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ platform: "workbuddy", userAction: true }),
+      });
+    } else {
+      data = await getJSON("/api/otto-aily/handoff", {
+        method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ userAction: true }),
+      });
+    }
+    const message = data && (data.message || data.handoff || data.text);
+    if (!message) throw new Error("接口没有返回连接包内容");
+    const intro = '\n\n验收与回报：这是交给当前智能体执行的任务，不是请你总结说明。只在所属环境执行；缺权限或功能就停下，报告卡在哪一步，不要改用其他模型。不要回显邀请码、令牌或个人路径。';
+    const steps = channel === 'workbuddy' ? '\n配对成功不代表计划已建。报告配对结果及下次执行时间；不能建计划就明确报告只能手动查收。在用户给当前成员发送一条定向验收任务后，可以立即执行包内的 inbox 与 reply。每次只领一件，不要并发。成功以原工作台同一消息下出现这个成员的回复为准。' : '\n请只报告实际完成的步骤。配置、领取和回到 OTTO 原消息是三件事。';
+    out.textContent = message + intro + steps;
+    out.style.display = "block";
+    $("copyrow-" + channel).style.display = "flex";
+    $("copied-" + channel).textContent = "";
+    refresh(channel);
+  } catch (error) {
+    showError(channel, error.message);
+  } finally {
+    button.disabled = false;
+    button.textContent = label;
+  }
+}
+
+async function copy(channel) {
+  const text = $("out-" + channel).textContent || "";
+  if (!text) return;
+  try {
+    await navigator.clipboard.writeText(text);
+    $("copied-" + channel).textContent = "已复制";
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents($("out-" + channel));
+    const selection = getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    $("copied-" + channel).textContent = "已选中，按 Ctrl+C 复制";
+  }
+}
+
+const query = new URLSearchParams(location.search);
+function selectTab(channel) {
+  if (!endpoints.has(channel)) channel = 'hermes';
+  document.querySelectorAll('.tab').forEach(tab => {
+    const selected = tab.dataset.tab === channel;
+    tab.classList.toggle('active', selected);
+    tab.setAttribute('aria-pressed', String(selected));
+  });
+  document.querySelectorAll('.panel').forEach(p => { p.style.display = p.id === 'panel-' + channel ? 'block' : 'none'; });
+}
+selectTab(query.get('channel'));
+for (const tab of document.querySelectorAll('.tab')) tab.addEventListener('click', () => { selectTab(tab.dataset.tab); refresh(tab.dataset.tab); });
+
+$('return-otto').addEventListener('click', event => {
+  event.preventDefault();
+  location.replace('/');
+});
+document.querySelectorAll("[data-gen]").forEach((b) => b.addEventListener("click", () => generate(b.dataset.gen)));
+document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", () => copy(b.dataset.copy)));
+document.querySelectorAll("[data-refresh]").forEach((b) => b.addEventListener("click", () => refreshCurrent()));
+async function switchAily(on) {
+  const question = on ? '允许本次启动 Cloudflare 临时 HTTPS 隧道？只有 Aily 成员收件箱会对外提供；服务商会转发任务和答复。停用或退出 OTTO 后地址作废。' : '停用本次收件箱并作废临时授权？请先让 Aily 停止本次查收计划；未完成的任务不会重派。';
+  if (!window.confirm(question)) return;
+  const btn = $(on ? 'aily-enable' : 'aily-disable');btn.disabled = true;
+  showError('aily',''); $('out-aily').textContent=''; $('out-aily').style.display='none'; $('copyrow-aily').style.display='none';
+  pill($('status-aily'),on?'正在申请临时地址…':'正在停用…','warn');
+  try { await getJSON('/api/otto-aily/'+(on?'enable':'disable'), {method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({userAction:true})}); }
+  catch(e){showError('aily',e.message);}finally{await refresh('aily');}
+}
+$('aily-enable').addEventListener('click',()=>switchAily(true));
+$('aily-disable').addEventListener('click',()=>switchAily(false));
+function refreshCurrent() {
+  const active = document.querySelector(".tab.active");
+  if (active) refresh(active.dataset.tab);
+}
+["hermes", "workbuddy", "aily"].forEach(refresh);
+setInterval(refreshCurrent, 8000);
+</script>
+</body>
+</html>
