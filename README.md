@@ -7,7 +7,10 @@
 | 要直接用 | [Releases](https://github.com/PETERPANccc/otto/releases) | 解压即用，内置运行时与 Codex CLI，不需要装 Node。当前提供的是**候选包**。 |
 | 要看/改/自己编 | 就是这个仓库 | 源码在这里，构建命令见「从源码构建」。 |
 
-> **候选状态（0.1.200-otto.2-rc.1）**
+> **WorkBuddy 更新（0.1.200-otto.2-rc.2，Windows x64 增量包）**
+> 已有 rc.1：退出 OTTO，按 [更新说明](docs/WorkBuddy-rc2.md) 应用[小补丁](https://github.com/PETERPANccc/otto/releases/tag/v0.1.200-otto.2-rc.2)，无需换目录或重置。新用户需要先解压 [rc.1 完整包](https://github.com/PETERPANccc/otto/releases/tag/v0.1.200-otto.2-rc.1)。rc.2 不含运行时，不能单独运行。补丁阻止本机连接信息不符时消耗邀请，不能恢复已丢失的凭据。
+>
+> **桌面基线（0.1.200-otto.2-rc.1）**
 > 这是候选版本，不是正式版。桌面包已按 [COMPLIANCE 说明](docs/COMPLIANCE.md) 去掉三段禁止再分发的第三方组件（OpenMausBot Enterprise 目录、Cursor SDK、Anthropic Agent SDK），代价是 Cursor 与 Claude Agent 两个 provider 不可用。**干净 Windows 首启与三个真实成员的原消息往返还没验收**，所以本标签保持 Pre-release。旧的 `v0.1.200-otto.1` 附件已撤回，标签保留。
 
 ## 这份源码是什么
@@ -46,7 +49,7 @@ pnpm dev:desktop    # 开发模式跑桌面端
 
 ## 数据与隐私
 
-程序运行后的数据都在程序目录的 `data\` 下，不在仓库里，也不随发行包附带。仓库不含任何用户数据、聊天记录、账号凭据。
+便携启动器将工作区和桌面配置放在程序目录的 `data\` 下。WorkBuddy 的连接信息和回执还保存在当前用户的 `%LOCALAPPDATA%\OTTO\otto\workbuddy` 下。请勿转发这些目录或将它们随程序分发。
 
 ## 许可
 

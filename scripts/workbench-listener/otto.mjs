@@ -1,3 +1,4 @@
+// OTTO rc.2: verify the WorkBuddy workspace before consuming an invitation.
 import { request } from 'node:http';
 import { randomUUID, createHash } from 'node:crypto';
 import { mkdir, lstat, readFile, writeFile, open, rename, unlink, realpath } from 'node:fs/promises';
@@ -18,14 +19,23 @@ async function small(path,max=4096) {
   const st=await lstat(path);if(!st.isFile() || st.isSymbolicLink() || st.nlink!==1 || st.size>max)throw Error('Invalid OTTO private file');
   return JSON.parse((await readFile(path,'utf8')).replace(/^\uFEFF/,''));
 }
+async function workBuddyEndpoint(dir,profile,invitation) {
+  const endpoint=await small(join(dir,'endpoint.json')).catch(()=>null);
+  if(!shape(endpoint,['version','workspaceId','origin']) || endpoint.version!==1 || endpoint.workspaceId!==profile ||
+     typeof endpoint.origin!=='string' || (invitation!==undefined && endpoint.origin!==invitation)) {
+    throw Error('OTTO_LOCAL_MISMATCH：本机连接信息不可用或与邀请不符。请确认 OTTO 已打开、同一 Windows 用户和工作区，使用本次启动的说明。');
+  }
+  localOrigin(endpoint.origin);
+  return endpoint;
+}
 async function atomic(path,value) {
   const tmp=path+'.'+randomUUID()+'.tmp';
   await writeFile(tmp,JSON.stringify(value),{flag:'wx',mode:0o600});
   await rename(tmp,path);
 }
 async function input(max=12288) {
-  let text='';for await(const c of process.stdin){text+=c.toString('utf8');if(Buffer.byteLength(text)>max)throw Error('OTTO input too large');}
-  return JSON.parse(text.replace(/^\uFEFF/,''));
+  const chunks=[];let size=0;for await(const c of process.stdin){size+=c.length;if(size>max)throw Error('OTTO input too large');chunks.push(c);}
+  return JSON.parse(Buffer.concat(chunks).toString('utf8').replace(/^\uFEFF/,''));
 }
 export async function post(origin,path,body,token) {
   localOrigin(origin);if(!['pair','claim','reply','status'].includes(path))throw Error('Invalid OTTO action');
@@ -62,6 +72,7 @@ export async function runOtto(action,profile,{local=process.env.LOCALAPPDATA,pai
     if(action==='setup') {
       const v=supplied;
       if(!v||typeof v!=='object'||Array.isArray(v)||typeof v.url!=='string'||v.workspaceId!==profile||!/^ottopair_[\w-]{32}$/.test(v.code)||(v.channel!==undefined&&!['workbuddy','hermes','aily'].includes(v.channel)))throw Error('Invalid OTTO invitation');
+      if(target==='workbuddy')await workBuddyEndpoint(actual,profile,v.url);
       const result=await post(v.url,'pair',{code:v.code,workspaceId:profile,...(typeof v.name==='string'&&v.name.trim()?{name:v.name.trim().slice(0,32)}:{}),...(v.profile&&typeof v.profile==='object'?{profile:v.profile}:{})});
       const r=result.body;
       if(!shape(r,['workspaceId','memberId','token']) || r.workspaceId!==profile || typeof r.memberId!=='string' || !/^otto_[\w-]{43}$/.test(r.token))throw Error('Invalid OTTO pairing response');
@@ -69,7 +80,11 @@ export async function runOtto(action,profile,{local=process.env.LOCALAPPDATA,pai
       await atomic(operation,null);
       return {paired:true,mode:'scheduled-pull',scheduleConfigured:false};
     }
-    const c=await small(credentials),endpoint=await small(join(actual,'endpoint.json'));
+    const endpoint=target==='workbuddy'?await workBuddyEndpoint(actual,profile):await small(join(actual,'endpoint.json'));
+    const c=await small(credentials).catch(error=>{
+      if(target!=='workbuddy')throw error;
+      throw Error('OTTO_MEMBER_UNAVAILABLE：当前用户读不到此工作区的配对凭据。请用最初配对的本机用户和工作区查收，不要复制凭据、解绑或重置。');
+    });
     if(!shape(c,['version','workspaceId','memberId','token']) || c.version!==1 || c.workspaceId!==profile || !/^otto_[\w-]{43}$/.test(c.token) || !shape(endpoint,['version','workspaceId','origin']) || endpoint.version!==1 || endpoint.workspaceId!==profile)throw Error('OTTO local pairing unavailable');
     const origin=localOrigin(endpoint.origin);
     if(action==='status')return (await post(origin,'status',{},c.token)).body;
